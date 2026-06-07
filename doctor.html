@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Doctor — Appointments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h2>Doctor Dashboard</h2>
+
+  <div id="appointments">
+    <!-- Appointments list will be shown here -->
+  </div>
+
+  <script>
+    // Example: load appointments (placeholder)
+    const appointments = [
+      { name: "John Doe", symptoms: "Fever & cough" },
+      { name: "Mary Jane", symptoms: "Headache" }
+    ];
+    const apptDiv = document.getElementById("appointments");
+    appointments.forEach(a => {
+      apptDiv.innerHTML += `<p>Patient: ${a.name} – Symptoms: ${a.symptoms}</p>`;
+    });
+  </script>
+</body>
+</html>

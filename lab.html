@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab — Order Test</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h2>Laboratory — Order Test</h2>
+
+  <input type="text" id="labPatient" placeholder="Patient ID">
+  <input type="text" id="testType" placeholder="Test Type">
+  <button onclick="orderLabTest()">Order Test</button>
+
+  <script>
+    function orderLabTest() {
+      const pid = document.getElementById("labPatient").value;
+      const type = document.getElementById("testType").value;
+      alert(`Lab test ordered for Patient ${pid}: ${type}`);
+    }
+  </script>
+</body>
+</html>
